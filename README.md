@@ -17,21 +17,17 @@ A simple browser-based QR code generator. Enter any text or URL, pick a size and
 - JavaScript (Vanilla)
 - [qrcode.js](https://github.com/davidshimjs/qrcodejs) | for QR code generation
 
-## Demo
-
-🔗 [Live Demo](https://awaishussainsoomro.github.io/QRCodeGenerator/)
-
 ## Getting Started
 
 No build tools or installation needed, this is a static frontend project.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/YOUR_USERNAME/QRCodeGenerator.git
+   git clone https://github.com/awaishussainsoomro/QRCodeGenerator.git
    ```
 2. Navigate into the project folder
    ```bash
-   cd QRCodeGenerator
+   cd cd qr-code-generator
    ```
 3. Open `index.html` in your browser
    - You can simply double-click the file, or
